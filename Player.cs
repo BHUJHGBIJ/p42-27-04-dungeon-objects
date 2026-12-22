@@ -44,7 +44,7 @@ public class Player
     // Игрок получает урон. Здоровье не опускается ниже 0.
     public void TakeDamage(int amount)
     {
-        Health -= amount;
+        Health = Math.Max(0, Health - amount);
     }
 
     // Игрок лечится. Здоровье не поднимается выше MaxHealth.
